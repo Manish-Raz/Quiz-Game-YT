@@ -158,3 +158,9 @@ nextQuestionBtn.addEventListener("click", renderQuestion);
 document.querySelector(".try-again").addEventListener("click", resetQuiz);
 document.querySelector(".start-quiz-btn").addEventListener("click", startQuiz);
 
+// Add Enter key support to move to next question
+document.addEventListener("keydown",(e)=>{
+    if (e.key === "Enter"){
+        renderQuestion()
+    }
+})
